@@ -1,0 +1,11 @@
+{
+  "name": "weekly-limit",
+  "displayName": "Weekly Limit",
+  "version": "1.8.0",
+  "description": "Paces and tracks your weekly limit, and shows what is wasting it while you can still act",
+  "author": { "name": "ethannroche", "url": "https://github.com/ethannroche" },
+  "homepage": "https://github.com/ethannroche/claude-weekly-limit",
+  "repository": "https://github.com/ethannroche/claude-weekly-limit",
+  "license": "MIT",
+  "keywords": ["usage", "weekly-limit", "status-line", "tokens", "no-fluff", "concise"]
+}

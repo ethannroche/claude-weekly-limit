@@ -1,0 +1,12 @@
+{
+  "name": "weekly-limit",
+  "description": "Weekly limit tracking for Claude Code",
+  "owner": { "name": "ethannroche" },
+  "plugins": [
+    {
+      "name": "weekly-limit",
+      "source": "./",
+      "description": "Paces and tracks your weekly limit, and shows what is wasting it while you can still act"
+    }
+  ]
+}
